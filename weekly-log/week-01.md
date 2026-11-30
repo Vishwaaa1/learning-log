@@ -6,9 +6,10 @@
 
 - [x] GitHub account created
 - [x] learning-log repo created with README
-- [ ] TryHackMe account created
-- [ ] Pre Security path started: first networking room
-- [ ] 3 daily news sources chosen and first 20 minutes read
+- [x] TryHackMe account created
+- [x] Pre Security path started: completed a hands-on lab in Computer Fundamentals (rebuilt a workstation from a breach scene)
+- [ ] First networking room ("What is Networking?", Section 5): still to do
+- [x] 3 daily news sources chosen and first 20 minutes read
 
 ## News sources
 
@@ -18,8 +19,16 @@
 
 ## What I learned today
 
-(fill in: 3 bullet points in my own words)
+1. TryHackMe lab: I rebuilt a computer from recovered parts by connecting simulated components to the motherboard, booted it, and found and emailed the evidence file. Lesson: you need to know what each part does and which parts belong.
+2. AI is a large part of today's world. Cybersecurity has existed for decades, but automation means more attacks run by scripts. A recent Check Point server campaign was suspected to be AI-driven (suspected, not confirmed).
+3. LLMjacking: stealing access to someone's AI service or API keys so the attacker's usage runs on the victim's bill.
+4. Attackers are using AI and automation to work faster and at larger scale. Defenders use AI too.
+5. CISA added four exploited flaws to its KEV list (KEV = being exploited right now, so patch first):
+   - Synology DSM: the operating system for Synology network storage devices
+   - BerriAI LiteLLM: connects applications to different AI models (shows AI tooling is now a target)
+   - Apache Axis: helps applications communicate with each other (CVSS 9.8: unauthenticated remote code execution)
+   - REDCap: collects and manages research data (CVSS 9.8: unauthenticated remote code execution)
 
 ## Questions / blockers
 
-(none yet)
+- Which room was the breach-scene lab? Check the room name on TryHackMe and add it here.
