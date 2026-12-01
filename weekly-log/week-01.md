@@ -14,7 +14,7 @@
 - [x] TryHackMe account created
 - [x] Pre Security path started: completed a hands-on lab in Computer Fundamentals (rebuilt a workstation from a breach scene)
 - [x] 3 daily news sources chosen and first 20 minutes read
-- [ ] "What is Networking?" room (Section 5): moved to Day 2
+- [ ] "What is Networking?" room (Section 5): moved to Day 3
 
 **What I learned**
 1. TryHackMe lab: I rebuilt a computer from recovered parts by connecting simulated components to the motherboard, booted it, and found and emailed the evidence file. Lesson: you need to know what each part does and which parts belong.
@@ -34,26 +34,28 @@
 
 ## Day 2 - Tue 1 Dec
 
-**Plan**
-- [ ] TryHackMe: "What is Networking?" (Section 5)
-- [ ] News, 20 min
-- [ ] Add networking terms to cheatsheets/glossary.md
+**Done**
+- [x] TryHackMe: Operating Systems intro and its hands-on labs (Section 3, Operating Systems Basics)
+- [x] News read
+- [ ] "What is Networking?" room: moved to Day 3
+- [ ] Networking terms in cheatsheets/glossary.md: moved to Day 3
 
 **What I learned**
-1. 
-2. 
+1. Finished the Operating Systems intro and its labs on TryHackMe.
+2. News: a Docker sandbox flaw let a malicious AI agent steal API keys. (To follow up: what exactly was the flaw, and how can it be prevented?)
 3. 
 
 **Questions / blockers**
-- 
+- Add one or two key things from the OS labs here in my own words.
 
 ---
 
 ## Day 3 - Wed 2 Dec
 
 **Plan**
-- [ ] TryHackMe room:
+- [ ] TryHackMe: "What is Networking?" (Section 5)
 - [ ] News, 20 min
+- [ ] Add networking terms to cheatsheets/glossary.md
 
 **What I learned**
 1. 
