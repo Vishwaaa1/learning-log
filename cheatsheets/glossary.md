@@ -30,3 +30,11 @@ Starter definitions from Day 1 news. Rewrite each one in my own words as I learn
 ## Networking terms (add from TryHackMe)
 
 - (fill in: network, IP address, router, switch, protocol)
+## Case study: Django / GeoDjango CVEs (Day 3)
+
+- **CVE-2026-15307**: the initial vulnerability. Could let attackers write files on the server through GeoDjango raster parsing.
+- **CVE-2026-87890**: an incomplete fix. Addressed the earlier issue but left another weakness that could enable SSRF.
+- **CVE-2026-124827 (Django4Shell)**: critical. Found another weakness in the RasterField assignment process, potentially allowing arbitrary file writes and RCE.
+- **SSRF (server-side request forgery)**: tricking a server into making requests on the attacker's behalf, for example to internal systems.
+- **Incomplete fix**: a patch that closes one path but leaves a related weakness, so the same bug family comes back as a new CVE.
+- **Least privilege**: give each account only the access it needs. Roles help, but a low-privilege account must not be able to reach code execution.
