@@ -14,7 +14,6 @@
 - [x] TryHackMe account created
 - [x] Pre Security path started: completed a hands-on lab in Computer Fundamentals (rebuilt a workstation from a breach scene)
 - [x] 3 daily news sources chosen and first 20 minutes read
-- [ ] "What is Networking?" room (Section 5): moved to Day 3
 
 **What I learned**
 1. TryHackMe lab: I rebuilt a computer from recovered parts by connecting simulated components to the motherboard, booted it, and found and emailed the evidence file. Lesson: you need to know what each part does and which parts belong.
@@ -37,8 +36,6 @@
 **Done**
 - [x] TryHackMe: Operating Systems intro and its hands-on labs (Section 3, Operating Systems Basics)
 - [x] News read
-- [ ] "What is Networking?" room: moved to Day 3
-- [ ] Networking terms in cheatsheets/glossary.md: moved to Day 3
 
 **What I learned**
 1. Finished the Operating Systems intro and its labs on TryHackMe.
@@ -52,15 +49,22 @@
 
 ## Day 3 - Wed 2 Dec
 
-**Plan**
-- [ ] TryHackMe: "What is Networking?" (Section 5)
-- [ ] News, 20 min
-- [ ] Add networking terms to cheatsheets/glossary.md
+**Done**
+- [x] TryHackMe: "What is Networking?" (Section 5)
+- [x] News read
+- [x] Glossary: added the Django CVEs (no new networking terms today)
 
 **What I learned**
-1. 
-2. 
-3. 
+1. Completed "What is Networking?". The remaining Network Fundamentals rooms are for tomorrow.
+2. News: [New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation](https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html) (The Hacker News). Three related CVEs show how one weak spot can take several fixes:
+   - CVE-2026-15307: the initial vulnerability. Could let attackers write files on the server through GeoDjango raster parsing.
+   - CVE-2026-87890: an incomplete fix. Addressed the earlier issue but left another weakness that could enable SSRF.
+   - CVE-2026-124827 (Django4Shell): critical. Found another weakness in the RasterField assignment process, potentially allowing arbitrary file writes and RCE.
+3. My takeaway: role-based access control is needed, because this could only be done by authorized users and not just anyone.
+
+**Follow-up (from review)**
+- For the first CVE, sources say the attacker needed a staff account with view permission. So roles were already in place, and a low-privilege account was still enough to reach RCE. Lesson: roles are not enough on their own. Also use least privilege, patch quickly, and treat all input as untrusted, even from logged-in users.
+- Still to verify for Django4Shell itself: what access does the attacker need?
 
 **Questions / blockers**
 - 
@@ -70,8 +74,9 @@
 ## Day 4 - Thu 3 Dec
 
 **Plan**
-- [ ] TryHackMe room:
+- [ ] TryHackMe: continue Section 5, Network Fundamentals (next: Intro to LAN)
 - [ ] News, 20 min
+- [ ] Add networking terms to cheatsheets/glossary.md
 
 **What I learned**
 1. 
