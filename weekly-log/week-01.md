@@ -73,26 +73,28 @@
 
 ## Day 4 - Thu 3 Dec
 
-**Plan**
-- [ ] TryHackMe: continue Section 5, Network Fundamentals (next: Intro to LAN)
-- [ ] News, 20 min
-- [ ] Add networking terms to cheatsheets/glossary.md
+**Done**
+- [x] TryHackMe: Intro to LAN, worked on LAN topologies (Section 5, Network Fundamentals)
+- [ ] News: not read today
+- [ ] Networking terms in cheatsheets/glossary.md: moved to Day 5
 
 **What I learned**
-1. 
+1. Worked through the Intro to LAN room, focusing on LAN topologies.
 2. 
 3. 
 
 **Questions / blockers**
-- 
+- Add 2-3 points in my own words: which topologies the room covered and how they differ.
+- Missed the daily news today. Catch up with a 20-minute read tomorrow.
 
 ---
 
 ## Day 5 - Fri 4 Dec
 
 **Plan**
-- [ ] TryHackMe room:
+- [ ] TryHackMe: OSI Model (next room in Section 5)
 - [ ] News, 20 min
+- [ ] Add networking terms (LAN, topologies, etc.) to cheatsheets/glossary.md
 
 **What I learned**
 1. 
