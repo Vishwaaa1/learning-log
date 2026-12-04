@@ -91,18 +91,23 @@
 
 ## Day 5 - Fri 4 Dec
 
-**Plan**
-- [ ] TryHackMe: OSI Model (next room in Section 5)
-- [ ] News, 20 min
-- [ ] Add networking terms (LAN, topologies, etc.) to cheatsheets/glossary.md
+**Done**
+- [x] TryHackMe: OSI Model fundamentals (Section 5, Network Fundamentals)
+- [x] News read
+- [ ] Networking terms (LAN, topologies, OSI layers) in cheatsheets/glossary.md: still to do
 
 **What I learned**
-1. 
-2. 
-3. 
+1. Learned the fundamentals of the OSI model.
+2. News: GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers (The Hacker News). The backdoors involved were GitDoor and GraphDoor.
+3. My takeaway: organizations should not blindly trust traffic just because it comes from legitimate services like GitHub or GitLab. They should monitor unusual communication patterns, investigate suspicious processes and keep systems patched.
+
+**Follow-up (from review)**
+- GitDoor and GraphDoor are the names of the two backdoors. The technique is abusing trusted cloud services (GitHub, SharePoint, Ably) as command-and-control (C2) channels so the traffic blends in.
+- Kaspersky saw overlaps with Chinese-speaking threat groups but stopped short of definitive attribution. Use "suspected" in my notes.
+- Still to verify: the 80,409 figure and exactly how commit history was used. I could not confirm that number.
 
 **Questions / blockers**
-- 
+- Write the 7 OSI layers in order and one line on what each does, in my own words.
 
 ---
 
